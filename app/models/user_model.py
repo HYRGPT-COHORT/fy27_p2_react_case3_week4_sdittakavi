@@ -7,8 +7,9 @@ class User(Base):
     id = Column(Integer, primary_key=True, index=True)
     name = Column(String(100),nullable=False)
     email = Column(String(50),unique=True,nullable=False,index=True)
-    password = Column(String(20),nullable=False)
+    password = Column(String(255),nullable=False)
     mobile = Column(String(10),nullable=False)
+    role  = Column(String, default="customer", nullable=False)  # NEW for week-3
 
     cart_=relationship("Cart",back_populates="user_")
 

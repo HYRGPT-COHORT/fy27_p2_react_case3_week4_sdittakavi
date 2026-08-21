@@ -2,3 +2,17 @@ fastapi
 uvicorn
 sqlalchemy
 psycopg2-binary
+passlib[bcrypt]
+python-multipart
+
+# ── NEW for Week 3 ──
+python-jose[cryptography]
+httpx
+tenacity
+loguru
+pytest
+pytest-asyncio
+pytest-cov
+httpx
+sqlalchemy[asyncio]
+aiosqlite

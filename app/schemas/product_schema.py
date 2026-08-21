@@ -18,6 +18,7 @@ class ProductResponse(BaseModel):
     price: int
     available_quantity:int
     product_url:str | None
+    is_active: bool = True 
 
     class config:
         orm_mode=True

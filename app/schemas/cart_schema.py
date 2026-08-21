@@ -5,6 +5,9 @@ class Cart(BaseModel):
     product_id:int
     quantity:int = Field(...,gt=0)
 
+class CartUpdate(BaseModel):
+    quantity: int = Field(..., gt=0, description="Must be greater than 0")
+
 class CartResponse(BaseModel):
     id:int
     user_id:int
